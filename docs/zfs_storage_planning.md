@@ -64,6 +64,10 @@ disks in the market. If you can, try to avoid buying to Amazon as it's the
 devil. Try to buy them from a local store instead, that way you interact with a
 human and promote a local commerce.
 
+If you are thinking of used disks, [gear.casa](https://gear.casa/storage) shows
+the typical eBay asking price per TB by size and type. It only covers US
+listings, and its eBay links are affiliate links.
+
 Note: If you want a TL;DR you can jump to the
 [conclusion](#data-disk-conclusion).
 
